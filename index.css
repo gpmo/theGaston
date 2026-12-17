@@ -4,6 +4,24 @@ body {
     font-weight: 200;
     font-size: 18px;
 }
+
+#archive-banner {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    z-index: 9999;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+}
+
+#archive-banner span {
+    margin-right: 4px;
+}
 .typed-cursor {
     opacity: 1;
     -webkit-animation: blink 0.7s infinite;
